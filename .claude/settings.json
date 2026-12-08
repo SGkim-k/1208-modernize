@@ -95,8 +95,6 @@
       "Edit(/bakerydemo/base/fixtures/**)",
       "Edit(/bakerydemo/media/**)",
       "Read(/.env*)",
-      "Bash(git push*)",
-      "PowerShell(git push*)",
       "Bash(git tag -d*)",
       "PowerShell(git tag -d*)",
       "Bash(git tag --delete*)",
